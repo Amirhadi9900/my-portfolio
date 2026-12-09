@@ -49,7 +49,6 @@ const SKILL_CATEGORIES = [
       'Google Cloud',
       'Docker',
       'MongoDB',
-      'Kubernetes',
       'AWS',
       'Vercel',
       'Cloudflare',
