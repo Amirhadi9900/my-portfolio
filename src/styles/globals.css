@@ -21,6 +21,12 @@
     background-attachment: fixed;
     overflow-x: hidden;
   }
+
+  @media (pointer: coarse) {
+    body {
+      background-attachment: scroll;
+    }
+  }
   
   h1 {
     @apply font-heading font-bold tracking-tight;

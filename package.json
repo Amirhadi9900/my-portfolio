@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "audit": "npm audit --omit=dev",
+    "test:mobile-rendering": "node scripts/verify-mobile-rendering.mjs",
     "test:security": "node scripts/verify-xss.mjs && node scripts/verify-captcha.mjs && node scripts/verify-contact-response.mjs && node scripts/verify-error-logging.mjs && node scripts/verify-privacy-claims.mjs && node scripts/verify-scramble.mjs && node scripts/verify-cursor.mjs && node scripts/verify-rate-limit.mjs && node scripts/verify-csp.mjs"
   },
   "overrides": {
