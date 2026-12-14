@@ -542,6 +542,11 @@ select:focus-visible {
 .nav-sheet {
   border-radius: 0;
   background-color: rgba(6, 12, 28, 0.94);
+  scrollbar-width: none;
+}
+
+.nav-sheet::-webkit-scrollbar {
+  display: none;
 }
 
 /* The round control, shared by the hamburger that opens the takeover and the cross that

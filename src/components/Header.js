@@ -393,7 +393,7 @@ export default function Header() {
                     href={link.href}
                     scroll={false}
                     aria-current={activeLink === link.href ? 'true' : undefined}
-                    className={`nav-link flex items-baseline gap-4 border-t border-white/10 py-5 no-underline ${
+                    className={`nav-link flex items-center gap-4 border-t border-white/10 py-5 no-underline ${
                       activeLink === link.href ? 'active' : 'text-slate-200/70 hover:text-white'
                     }`}
                     onClick={(event) => handleMobileNav(event, link.href.slice(1))}
